@@ -27,7 +27,7 @@ Use the light version on dark grounds. The line drawing in light ink looks like 
 | [`studies/3-line-reworked/`](studies/3-line-reworked/) | Line again, from its own proportions. Near was the closest |
 | [`studies/4-cuter-near/`](studies/4-cuter-near/) | Near with larger and lower eyes, a smaller nose and softer cheeks. `d-bigger-eyes` became the logo |
 | [`studies/5-lettering/`](studies/5-lettering/) | Nameplate sketches, from a ready-made typeface to the monospaced alphabet |
-| [`in-use/cavu/`](in-use/cavu/) | The nameplate and the circuit board of the [cavu](https://github.com/pedapudi/cavu) air purifier |
+| [`in-use/cavu/`](in-use/cavu/) | The nameplate and the circuit board of the cavu air purifier |
 
 The `sheet` pictures are working sketches in the order in which they were made.
 
